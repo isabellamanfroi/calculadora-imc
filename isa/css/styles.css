@@ -1,0 +1,31 @@
+#card {
+    width: 70%;
+    background-color: rgb(210, 212, 172);
+    margin: 0 auto;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+}
+
+input {
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 15px;
+    border-color: rgb(218, 218, 218);
+}
+
+#botao {
+    background-color: rgb(164, 230, 189);
+    color: rgb(255, 255, 255);
+    padding: 20px;
+    font-size: larger;
+    border-radius: 8px;
+    border-color: rgb(255, 255, 255);
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    
+}
+
+#botao:hover {
+    background-color: rgb(233, 210, 109);
+    cursor: pointer;
+}
